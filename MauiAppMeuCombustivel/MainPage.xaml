@@ -6,21 +6,47 @@
     <ScrollView>  <!--Componente ScrollView para permitir a rolagem da tela caso o conteúdo ultrapasse o tamanho da tela do dispositivo -->
         <!-- Componente VerticalStackLayout para organizar os elementos em uma pilha vertical -->
         <VerticalStackLayout    
-            Padding="30,0"
+            Padding="20,0"
             Spacing="25">
+            
+            <!-- Título do aplicativo -->
+            <Label Text="MeU CoMbUsTíVeL ReNtÁvEl"
+                   TextColor="red" 
+                   FontAttributes="Bold" 
+                   FontSize="20"
+                   TextDecorations="Underline"
+                   HorizontalOptions="Center"></Label>
+            
+            <!-- Imagem armazenada em source -->
             <Image
-                Source="dotnet_bot.png"
+                Source="meu_combustivel_rentavel.png"
                 HeightRequest="185"
                 Aspect="AspectFit"
-                SemanticProperties.Description="dot net bot in a race car number eight" />
-            <Label Text="Preço do Etanol:"></Label> <!-- Componente Label trazendo a informação do que deve ser preenchido: -->
-            <Entry x:Name="txt_etanol" Placeholder="R$"></Entry> <!--Permitindo a inserção de dados pelo usuário através do Elemento Entry -->
-
-            <Label Text="Preço da Gasolina:"></Label> <!-- Componente Label trazendo a informação do que deve ser preenchido: -->
-            <Entry x:Name="txt_gasolina" Placeholder="R$"></Entry> <!--Permitindo a inserção de dados pelo usuário através do Elemento Entry-->
+                SemanticProperties.Description="Logo do aplicativo Meu Combustível Rentável" />
             
-            <Button Text="Qual compensa mais?" Clicked="Button_Clicked"></Button> <!-- Componente Button criando botão para trazer interação a tela -->
-        </VerticalStackLayout>
-    </ScrollView>
+            <!-- Nome e descrição do aplicativo -->
+            <Label Text="Descubra qual combustível está mais vantajoso para você." 
+                   Background="LightGoldenrodYellow" 
+                   TextColor="DarkBlue" 
+                   FontAttributes="Bold" 
+                   HorizontalOptions="Center"></Label>
 
-</ContentPage>
+            <!-- Locais responsáveis por coletar informações do veículo -->
+            <Label Text="Marca do Veículo:" FontAttributes="Bold"></Label> <!-- Componente Label trazendo a informação do que deve ser preenchido: -->
+            <Entry x:Name="txt_marca" Placeholder="Informe o fabricante do veículo"></Entry> <!--Permitindo a inserção de dados pelo usuário através do Elemento Entry-->
+
+            <Label Text="Modelo do Veículo:" FontAttributes="Bold"></Label>
+            <Entry x:Name="txt_modelo" Placeholder="Informe o modelo do veículo"></Entry>
+
+            <Label Text="Preço do Etanol:" FontAttributes="Bold"></Label> 
+            <Entry x:Name="txt_etanol" Placeholder="Informe o valor do Etanol"></Entry> 
+
+            <Label Text="Preço da Gasolina:" FontAttributes="Bold"></Label>
+            <Entry x:Name="txt_gasolina" Placeholder="Informe o valor da Gasolina"></Entry>
+
+            <!-- Botão para calcular qual combustível é mais vantajoso -->
+            <Button Text="Ver Resultado" Clicked="Button_Clicked" FontAttributes="Bold"></Button> <!-- Componente Button criando botão para trazer interação a tela -->
+        </VerticalStackLayout> <!-- Fechando o VerticalStackLayout -->
+    </ScrollView> <!-- Fechando o ScrollView -->
+
+</ContentPage> <!-- Fechando o ContentPage -->
